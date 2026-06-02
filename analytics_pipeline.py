@@ -14,7 +14,7 @@ print(f"Total Revenue: ${total_revenue:,.2f}")
 print(f"Average Conversion Rate: {avg_conversion:.2%}")
 print(f"Average Engagement Score: {avg_engagement:.2f}")
 
-# Regional analysis
+# Regional analysis for monthly revenue
 regional_summary = (
     df.groupby("region")["monthly_revenue"]
     .mean()
